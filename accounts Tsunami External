@@ -1,0 +1,20 @@
+[
+  {
+    "Username": "user1",
+    "Password": "pass1",
+    "Key": "abc123",
+    "HWID": "9A3B..." 
+  },
+  {
+    "Username": "user2",
+    "Password": "pass2",
+    "Key": "key2",
+    "HWID": "9A3B..."
+  },
+  {
+    "Username": "user3",
+    "Password": "pass3",
+    "Key": "key3",
+    "HWID": "9A3B..."
+  }
+]
